@@ -33,3 +33,12 @@ Dec 2024 <br>
 <br>
 Link: [https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Crypto/PQC-joint-statement.pdf?__blob=publicationFile&v=3](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Crypto/PQC-joint-statement.pdf?__blob=publicationFile&v=3)
 
+<br><br><br>
+
+## Quantum Safe Financial Forum - A call to action
+Feb 2025 <br>
+<img width="243" height="350" alt="image" src="https://github.com/user-attachments/assets/89f7349c-e0fa-497e-a7ac-b6d5c9e06688" />
+<br><br><br><br>
+Link: [https://www.europol.europa.eu/cms/sites/default/files/documents/Quantum-safe-financial-forum-2025.pdf](https://www.europol.europa.eu/cms/sites/default/files/documents/Quantum-safe-financial-forum-2025.pdf)
+
+
