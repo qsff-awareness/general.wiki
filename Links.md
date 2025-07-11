@@ -25,6 +25,8 @@
 * [World Economic Forum - Quantum Security for the Financial Sector: Informing Global Regulatory Approaches](https://urldefense.com/v3/__https:/www3.weforum.org/docs/WEF_Quantum_Security_for_the_Financial_Sector_2024.pdf__;!!OMGRPR5eiCE28w!r5i8gZKqbvRpYmVerm7kRXRXfHMyxFOfg0PbK2-T71jF7IhZmzLcfQxOSS2zrHqOv1ZVSmeHXb3KkCUCsSs5LcwssZC-FOLLIHEi$)
 * [World Economic Forum - Embracing the Quantum Economy: A Pathway for Business Leaders](https://urldefense.com/v3/__https:/reports.weforum.org/docs/WEF_Embracing_the_Quantum_Economy_2024.pdf__;!!OMGRPR5eiCE28w!r5i8gZKqbvRpYmVerm7kRXRXfHMyxFOfg0PbK2-T71jF7IhZmzLcfQxOSS2zrHqOv1ZVSmeHXb3KkCUCsSs5LcwssZC-FM-iee4v$)
 
+<br><br>
+
 # Available Training Materials:
 * [IBM Quantum](https://urldefense.com/v3/__https:/quantum.ibm.com/__;!!OMGRPR5eiCE28w!r5i8gZKqbvRpYmVerm7kRXRXfHMyxFOfg0PbK2-T71jF7IhZmzLcfQxOSS2zrHqOv1ZVSmeHXb3KkCUCsSs5LcwssZC-FOx3HkKc$) – Quantum capable dev environment for interacting with quantum algorithms
 * [Sandbox AQ](https://urldefense.com/v3/__https:/www.sandboxaq.com/solutions/large-quantitative-models__;!!OMGRPR5eiCE28w!r5i8gZKqbvRpYmVerm7kRXRXfHMyxFOfg0PbK2-T71jF7IhZmzLcfQxOSS2zrHqOv1ZVSmeHXb3KkCUCsSs5LcwssZC-FOQBy1fe$) – Offers some education resources explaining fundamentals of quantum algorithms
