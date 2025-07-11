@@ -19,9 +19,17 @@ Link: [https://digital-strategy.ec.europa.eu/en/library/coordinated-implementati
 
 <br><br><br>
 
-## European Security Communication (Communication )
+## European Security Communication (Communication)
 April 2025 <br>
 <img align="left" width="367" height="510" alt="image" src="https://github.com/user-attachments/assets/6008948b-0dcc-404f-9af0-8d63e13e2cc2" />
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 Link: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52025DC0148&qid=1748038618922](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52025DC0148&qid=1748038618922)
+
+<br><br><br>
+
+## Security Centers of 18 Member States
+Dec 2024 <br>
+<img width="484" height="688" alt="image" src="https://github.com/user-attachments/assets/280ec0ad-12f8-4102-9b89-cefd5b306bec" />
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+Link: [https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Crypto/PQC-joint-statement.pdf?__blob=publicationFile&v=3](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Crypto/PQC-joint-statement.pdf?__blob=publicationFile&v=3)
 
