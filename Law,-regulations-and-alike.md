@@ -22,6 +22,6 @@ Link: [https://digital-strategy.ec.europa.eu/en/library/coordinated-implementati
 ## European Security Communication (Communication )
 April 2025 <br>
 <img align="left" width="367" height="510" alt="image" src="https://github.com/user-attachments/assets/6008948b-0dcc-404f-9af0-8d63e13e2cc2" />
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 Link: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52025DC0148&qid=1748038618922](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52025DC0148&qid=1748038618922)
 
