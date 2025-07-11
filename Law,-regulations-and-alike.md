@@ -5,13 +5,16 @@ Here is a (trying-to-be rather comprehensive) list of the regulations, and impor
 # Regulation and alike
 ## Quantum-readiness for the financial system: a roadmap
 July 2025 <br>
-
-<figure>
 <img align="left" style="display:block" width="367" height="510" alt="image" src="https://github.com/user-attachments/assets/72f18d43-703d-4c32-a05c-95c45f4b236c"> 
-</figure> 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-
 Link: [https://www.bis.org/publ/bppdf/bispap158.pdf](https://www.bis.org/publ/bppdf/bispap158.pdf) <br>
+
+
+## European Recommendation (Guidelines)
+June 2025 <br>
+<img width="367" height="510" alt="image" src="https://github.com/user-attachments/assets/6689197c-e8e7-4431-aae9-3525abfdacda" />
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+Link: [https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography](https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography) <br>
 
 
 
