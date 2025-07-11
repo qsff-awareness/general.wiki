@@ -9,7 +9,7 @@ July 2025 <br>
 <figure>
 <img align="left" style="display:block" width="367" height="510" alt="image" src="https://github.com/user-attachments/assets/72f18d43-703d-4c32-a05c-95c45f4b236c"> 
 </figure> 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 Link: [https://www.bis.org/publ/bppdf/bispap158.pdf](https://www.bis.org/publ/bppdf/bispap158.pdf) <br>
 
