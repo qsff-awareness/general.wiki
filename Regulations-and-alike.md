@@ -27,6 +27,8 @@ Link: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52025DC0148&q
 
 <br><br><br>
 
+# White papers (the important ones!)
+
 ## Security Centers of 18 Member States
 Dec 2024 <br>
 <img width="484" height="688" alt="image" src="https://github.com/user-attachments/assets/280ec0ad-12f8-4102-9b89-cefd5b306bec" />
